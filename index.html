@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entretien AMG-Féchoz · Guide de Préparation · Edem Hamrouni</title>
+  <meta name="description" content="Guide de préparation personnalisé pour l'entretien de stage communication chez AMG-Féchoz." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Spotlight cursor -->
+  <div class="spotlight" id="spotlight"></div>
+
+  <!-- Curtain intro -->
+  <div class="curtain" id="curtain">
+    <div class="curtain-left"></div>
+    <div class="curtain-right"></div>
+    <div class="curtain-center-content">
+      <p class="curtain-label">LEVER DE RIDEAU</p>
+      <h1 class="curtain-title">Entretien<br><em>AMG-Féchoz</em></h1>
+      <p class="curtain-sub">Guide de préparation · Edem Hamrouni</p>
+      <button class="curtain-btn" id="curtainBtn" onclick="openCurtain()">
+        <span>Commencer</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1L8 15M2 9L8 15L14 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <div class="main-wrapper" id="mainWrapper">
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+      <div class="nav-brand">
+        <span class="nav-dot"></span>
+        <span>Guide · AMG-Féchoz</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#entreprise">L'entreprise</a></li>
+        <li><a href="#atouts">Mes atouts</a></li>
+        <li><a href="#simulation">Simulation</a></li>
+        <li><a href="#questions">Mes questions</a></li>
+        <li><a href="#checklist">Check-list</a></li>
+      </ul>
+      <button class="nav-progress-btn" onclick="toggleProgress()">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.5" stroke="currentColor" stroke-width="1.2"/><path d="M9 5V9.5L12 11.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </button>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-bg-lines" aria-hidden="true">
+        <div class="hline" style="top:20%"></div>
+        <div class="hline" style="top:50%"></div>
+        <div class="hline" style="top:80%"></div>
+        <div class="vline" style="left:50%"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">Stage Communication · 2 à 6 mois</div>
+        <h1 class="hero-title">
+          <span class="hero-title-top">Prêt pour</span>
+          <em>AMG-Féchoz</em>
+        </h1>
+        <p class="hero-sub">Un guide de préparation personnalisé pour décrocher le stage qui allie culture, créativité et communication.</p>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <span class="meta-num">500+</span>
+            <span class="meta-label">références</span>
+          </div>
+          <div class="hero-meta-sep"></div>
+          <div class="hero-meta-item">
+            <span class="meta-num">35</span>
+            <span class="meta-label">ans d'expertise</span>
+          </div>
+          <div class="hero-meta-sep"></div>
+          <div class="hero-meta-item">
+            <span class="meta-num">3</span>
+            <span class="meta-label">sociétés dans le groupe</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Défiler</span>
+        <div class="scroll-line"></div>
+      </div>
+    </header>
+
+    <!-- Section : L'entreprise -->
+    <section class="section" id="entreprise">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">01</span>
+          <h2 class="section-title">Comprendre <em>l'entreprise</em></h2>
+          <p class="section-desc">À mémoriser avant d'entrer dans la salle</p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="card card--highlight">
+            <div class="card-icon">🎭</div>
+            <h3>Métier</h3>
+            <p><strong>Leader français en machinerie scénique</strong> — équipements de théâtres, opéras, auditoriums, musées. Projets "clés en main" : conception → fabrication → installation → maintenance.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📍</div>
+            <h3>Adresse</h3>
+            <p><strong>11 bis rue Scribe, 75009 Paris</strong><br>Face à l'Opéra Garnier — un détail symbolique fort à mentionner.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🌍</div>
+            <h3>Envergure</h3>
+            <p><strong>+500 références</strong> en France et à l'international. Présence depuis +35 ans. Société indépendante.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📱</div>
+            <h3>Réseaux — le gap</h3>
+            <p>LinkedIn : <strong>739 abonnés</strong> · Instagram : <strong>108 abonnés, 45 posts</strong>.<br>👉 <em>Leur com' est encore à construire — c'est ton argument massue.</em></p>
+          </div>
+        </div>
+
+        <div class="references-block">
+          <h3 class="block-title">Références à citer</h3>
+          <div class="ref-list">
+            <div class="ref-item">
+              <span class="ref-dot"></span>
+              <div>
+                <strong>Théâtre de la Ville</strong>
+                <span>Paris, France</span>
+              </div>
+            </div>
+            <div class="ref-item">
+              <span class="ref-dot"></span>
+              <div>
+                <strong>Opéra Grand Avignon</strong>
+                <span>Avignon, France</span>
+              </div>
+            </div>
+            <div class="ref-item">
+              <span class="ref-dot"></span>
+              <div>
+                <strong>Seine Musicale</strong>
+                <span>Boulogne-Billancourt, France</span>
+              </div>
+            </div>
+            <div class="ref-item">
+              <span class="ref-dot"></span>
+              <div>
+                <strong>André Malraux Scène Nationale</strong>
+                <span>Chambéry, France</span>
+              </div>
+            </div>
+            <div class="ref-item">
+              <span class="ref-dot"></span>
+              <div>
+                <strong>Grand Théâtre de Casablanca</strong>
+                <span>Casablanca, Maroc</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="insight-box">
+          <div class="insight-icon">💡</div>
+          <p><strong>À dire :</strong> <em>"J'ai visité votre site, votre LinkedIn et votre Instagram. Vous avez des projets incroyables — la Seine Musicale, l'Opéra Grand Avignon — mais votre présence digitale ne reflète pas encore l'ampleur de ce que vous réalisez. C'est exactement ce type de défi qui m'intéresse."</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section : Mes atouts -->
+    <section class="section section--dark" id="atouts">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">02</span>
+          <h2 class="section-title">Mes atouts <em>différenciants</em></h2>
+          <p class="section-desc">Ce qui me distingue des autres candidats</p>
+        </div>
+
+        <div class="atouts-grid">
+          <div class="atout-card">
+            <div class="atout-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="3" width="22" height="22" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M8 14h12M8 10h8M8 18h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Portfolio professionnel</h3>
+            <p>edemh.com — un site complet, en production. Rare chez un stagiaire. Montre que tu fais ce que tu dis.</p>
+            <span class="atout-tag">Preuve concrète</span>
+          </div>
+          <div class="atout-card">
+            <div class="atout-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="1.5"/><path d="M10 14l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Suite Adobe + Figma</h3>
+            <p>Outils demandés dans la fiche de poste. Tu es opérationnel dès le premier jour, pas en apprentissage.</p>
+            <span class="atout-tag">Compétence clé</span>
+          </div>
+          <div class="atout-card">
+            <div class="atout-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><polyline points="5,21 10,14 14,17 19,10 24,14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Double casquette Design + Dev</h3>
+            <p>UX/UI + Front-End = tu peux suggérer et implémenter des améliorations sur leur site web. Valeur ajoutée unique.</p>
+            <span class="atout-tag">Valeur ajoutée</span>
+          </div>
+          <div class="atout-card">
+            <div class="atout-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C8.477 4 4 8.477 4 14s4.477 10 10 10 10-4.477 10-10S19.523 4 14 4z" stroke="currentColor" stroke-width="1.5"/><path d="M14 9v5l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Formation BUT MMI</h3>
+            <p>Pluridisciplinaire par essence : design, code, stratégie, communication. Tu parles tous les langages.</p>
+            <span class="atout-tag">Formation</span>
+          </div>
+          <div class="atout-card">
+            <div class="atout-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 20l6-6 4 4 6-7 4 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Regard UX sur la com'</h3>
+            <p>Penser l'expérience utilisateur = tes supports de communication seront pensés ET efficaces pour leur cible.</p>
+            <span class="atout-tag">Pensée stratégique</span>
+          </div>
+          <div class="atout-card atout-card--accent">
+            <div class="atout-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4l2.5 7.5H24l-6.5 4.5 2.5 7.5L14 19l-6 4.5 2.5-7.5L4 11.5h7.5L14 4z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Idées concrètes à pitcher</h3>
+            <p>Tu arrives avec des propositions réelles sur leurs réseaux sociaux — tu ne cherches pas juste un stage, tu apportes une vision.</p>
+            <span class="atout-tag">Initiative</span>
+          </div>
+        </div>
+
+        <div class="pitch-box">
+          <h3>🎯 Ton pitch d'accroche</h3>
+          <blockquote>
+            "Je m'appelle Edem Hamrouni, je suis étudiant en BUT MMI. Ma formation couvre le design UX/UI, la communication visuelle et le développement front-end. J'ai un portfolio sur edemh.com. Ce qui m'a attiré vers AMG-Féchoz, c'est la combinaison rare entre un secteur que j'aime — le monde culturel — et un vrai besoin de structurer une communication qui est encore en construction. Je pense apporter quelque chose de concret."
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section : Simulation -->
+    <section class="section" id="simulation">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">03</span>
+          <h2 class="section-title">Simulation <em>de l'entretien</em></h2>
+          <p class="section-desc">Questions probables et réponses suggérées — clique pour révéler</p>
+        </div>
+
+        <div class="qa-phases">
+
+          <div class="qa-phase">
+            <div class="phase-header">
+              <span class="phase-badge">Phase 1</span>
+              <h3>Brise-glace <span>~5 min</span></h3>
+            </div>
+            <div class="qa-list">
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q">Q</span>
+                  <p>"Pouvez-vous vous présenter ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"Je m'appelle Edem Hamrouni, je suis étudiant en BUT MMI — Métiers du Multimédia et de l'Internet. Ma formation couvre le design UX/UI, la communication visuelle et le développement front-end. Concrètement, je conçois des interfaces web et des identités visuelles. J'ai un portfolio que vous pouvez consulter sur edemh.com. Ce qui m'a attiré vers AMG-Féchoz, c'est la combinaison rare entre un secteur que j'aime — le monde culturel — et un vrai besoin de structurer une communication encore en construction."</p>
+                </div>
+              </div>
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q">Q</span>
+                  <p>"Qu'est-ce qui vous a donné envie de postuler chez nous ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"J'ai regardé votre site, vos réseaux sociaux et votre LinkedIn. J'ai vu des projets impressionnants — la Seine Musicale, l'Opéra Grand Avignon — mais j'ai aussi remarqué que votre présence digitale ne reflète pas encore l'ampleur de ce que vous réalisez. Votre Instagram à 108 abonnés pour une entreprise qui équipe des centaines de scènes, c'est un vrai gap. C'est exactement ce type de défi qui m'intéresse : construire une présence de marque cohérente pour un acteur de référence."</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="qa-phase">
+            <div class="phase-header">
+              <span class="phase-badge">Phase 2</span>
+              <h3>Compétences <span>~15 min</span></h3>
+            </div>
+            <div class="qa-list">
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q">Q</span>
+                  <p>"Vous utilisez la suite Adobe ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"Oui, Photoshop et Illustrator font partie de mon quotidien en formation. J'utilise également Figma pour le prototypage et la conception d'interfaces — c'est complémentaire à Adobe pour tout ce qui est numérique. J'ai travaillé sur [mentionner un projet concret de ton portfolio]."</p>
+                  <div class="qa-tip">💡 Prépare 2-3 exemples de projets à citer depuis edemh.com</div>
+                </div>
+              </div>
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q">Q</span>
+                  <p>"Avez-vous déjà géré des réseaux sociaux ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"J'ai géré mes propres réseaux dans le cadre de mon portfolio et en cours j'ai travaillé sur des projets de stratégie éditoriale. Ce qui m'intéresse ici, c'est de travailler sur une marque B2B dans un secteur technique : ça demande de trouver le bon angle pour rendre un contenu visuel accessible à un public aussi bien professionnel du spectacle que grand public."</p>
+                </div>
+              </div>
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q">Q</span>
+                  <p>"Parlez-moi d'un projet dont vous êtes fier."</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"Mon portfolio lui-même est un excellent exemple : j'ai dû penser à la fois l'identité visuelle, l'expérience utilisateur, et le message à transmettre. C'est une démarche similaire à celle que vous attendez pour votre communication : un fond solide, une forme soignée, une cohérence globale. [Enchaîner avec un projet plus spécifique de ton choix]."</p>
+                </div>
+              </div>
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q">Q</span>
+                  <p>"Créatif ou rigoureux — comment vous situez-vous ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"Les deux sont indissociables. La créativité sans structure produit des choses jolies mais inefficaces. La rigueur sans créativité produit des choses efficaces mais sans âme. En BUT MMI on apprend exactement ça : un brief de communication, c'est une contrainte créative, pas une limitation. J'aime trouver la solution élégante qui répond à l'objectif."</p>
+                </div>
+              </div>
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q">Q</span>
+                  <p>"Votre niveau d'anglais ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"[Sois honnête - A2, B1, B2 ou C1.] Je lis et comprends bien l'anglais professionnel. Pour une marque avec des projets à l'international, c'est suffisant pour contribuer aux communications écrites et comprendre les briefs."</p>
+                  <div class="qa-tip">⚠️ Ne sur-évalue pas ton niveau — mieux vaut être honnête</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="qa-phase">
+            <div class="phase-header">
+              <span class="phase-badge">Phase 3</span>
+              <h3>Culture fit <span>~10 min</span></h3>
+            </div>
+            <div class="qa-list">
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q">Q</span>
+                  <p>"Comment voyez-vous votre contribution à notre communication ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"Je commencerais par observer et comprendre : votre cible, votre ton actuel, ce qui fonctionne. J'ai remarqué que votre Instagram existe mais est peu actif — 45 posts pour 500 références. Vos chantiers sont visuellement spectaculaires : des théâtres, des machineries, des coulisses. Ce sont des contenus qui peuvent créer une vraie communauté. Je verrais une ligne éditoriale autour du 'making of' de vos projets — les gens adorent voir ce qui se passe derrière la scène."</p>
+                </div>
+              </div>
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q">Q</span>
+                  <p>"Qu'est-ce que vous attendez de ce stage ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"Je veux sortir de la théorie et mettre les mains dans la réalité d'une entreprise. Pas juste créer des visuels — comprendre comment une stratégie de communication se construit sur la durée, comment on s'adresse à des clients BtoB, comment on raconte une expertise technique de façon engageante. AMG-Féchoz me semble l'endroit idéal : le défi est réel et le secteur est passionnant."</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Questions pièges -->
+          <div class="qa-phase qa-phase--danger">
+            <div class="phase-header">
+              <span class="phase-badge phase-badge--danger">⚠️ Pièges</span>
+              <h3>Questions difficiles <span>à anticiper</span></h3>
+            </div>
+            <div class="qa-list">
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q qa-q--danger">Q</span>
+                  <p>"Vous n'avez pas d'expérience en communication d'entreprise, est-ce un frein ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"C'est juste, je n'ai pas encore d'expérience longue en entreprise — mais ma formation BUT MMI est là pour ça. Et mon portfolio montre que je produis des livrables professionnels : pas des exercices académiques, mais des projets réels avec des contraintes réelles."</p>
+                </div>
+              </div>
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q qa-q--danger">Q</span>
+                  <p>"Pourquoi la communication et pas le développement web — votre portfolio est très technique ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"Pour moi les deux sont liés. Un bon communicant qui comprend les outils digitaux produit une communication plus efficace et adaptée. Je ne veux pas m'enfermer dans une case — c'est justement ce qui me rend polyvalent."</p>
+                </div>
+              </div>
+
+              <div class="qa-item" onclick="toggleQA(this)">
+                <div class="qa-question">
+                  <span class="qa-q qa-q--danger">Q</span>
+                  <p>"Que savez-vous de la machinerie scénique ?"</p>
+                  <span class="qa-arrow">▼</span>
+                </div>
+                <div class="qa-answer">
+                  <span class="qa-a">A</span>
+                  <p>"C'est l'ensemble des équipements techniques qui permettent à un lieu culturel de fonctionner — les cintres, les ponts lumière, les machineries de décors. AMG-Féchoz conçoit et installe les systèmes qui permettent de déplacer les décors et automatiser les mouvements de scène. C'est ce qui rend possibles les spectacles que le public voit. [Si tu ne sais pas quelque chose : 'Je suis encore en apprentissage du secteur, mais c'est exactement ce qui m'attire.']"</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section : Mes questions à poser -->
+    <section class="section section--dark" id="questions">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">04</span>
+          <h2 class="section-title">Mes questions <em>à leur poser</em></h2>
+          <p class="section-desc">Poser des questions montre que tu es engagé et professionnel</p>
+        </div>
+
+        <div class="questions-grid">
+          <div class="question-card">
+            <span class="question-num">1</span>
+            <p>"Quelles seront mes premières missions concrètes dans les premières semaines ?"</p>
+            <span class="question-why">Montre que tu es opérationnel</span>
+          </div>
+          <div class="question-card">
+            <span class="question-num">2</span>
+            <p>"Comment est organisé le pôle scénique — est-ce que je travaillerai avec des interlocuteurs des 3 entités ?"</p>
+            <span class="question-why">Montre que tu as lu la fiche de poste</span>
+          </div>
+          <div class="question-card">
+            <span class="question-num">3</span>
+            <p>"Vous participez au JTSE chaque année en novembre — est-ce que le stagiaire y est impliqué ?"</p>
+            <span class="question-why">Montre que tu as fait tes recherches</span>
+          </div>
+          <div class="question-card">
+            <span class="question-num">4</span>
+            <p>"Y a-t-il déjà une charte éditoriale pour les réseaux sociaux, ou c'est à construire ?"</p>
+            <span class="question-why">Montre ta vision stratégique</span>
+          </div>
+          <div class="question-card question-card--star">
+            <span class="question-num">5</span>
+            <p>"Avez-vous des projets d'amélioration ou de refonte de votre site web ?"</p>
+            <span class="question-why">⭐ Ouvre la porte à tes compétences front-end</span>
+          </div>
+        </div>
+
+        <!-- Idées à glisser -->
+        <div class="ideas-section">
+          <h3 class="block-title">💡 Idées à pitcher pour impressionner</h3>
+          <div class="ideas-grid">
+            <div class="idea-card">
+              <div class="idea-icon">📸</div>
+              <h4>Instagram "coulisses"</h4>
+              <p>Séries de posts sur les chantiers en cours, time-lapse de montage scénique, avant/après d'une installation.</p>
+            </div>
+            <div class="idea-card">
+              <div class="idea-icon">💼</div>
+              <h4>LinkedIn BtoB</h4>
+              <p>Articles sur leurs grands projets sous forme de case studies — valoriser leur expertise auprès des maîtres d'ouvrage.</p>
+            </div>
+            <div class="idea-card">
+              <div class="idea-icon">📧</div>
+              <h4>Newsletter</h4>
+              <p>Digester leurs projets récents + actualités du secteur = positionnement expert auprès de leurs clients.</p>
+            </div>
+            <div class="idea-card">
+              <div class="idea-icon">🎨</div>
+              <h4>Kit graphique</h4>
+              <p>Créer une charte graphique pour les publications réseaux sociaux — cohérence visuelle sur tous les canaux.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section : Check-list -->
+    <section class="section" id="checklist">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num">05</span>
+          <h2 class="section-title">Check-list <em>avant l'entretien</em></h2>
+          <p class="section-desc">Coche tout avant de partir — sans exception</p>
+        </div>
+
+        <div class="checklist-wrapper">
+          <div class="checklist-group">
+            <h3 class="checklist-group-title">📚 Préparation</h3>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Visité edemh.com et choisi <strong>3 projets à présenter</strong></span>
+            </label>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Lu la page "Réalisations" de amg-fechoz.com (les projets phares)</span>
+            </label>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Parcouru les posts LinkedIn d'AMG-Féchoz</span>
+            </label>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Regardé les posts Instagram @amgfechoz</span>
+            </label>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Préparé ses <strong>questions à poser</strong> (section 04)</span>
+            </label>
+          </div>
+
+          <div class="checklist-group">
+            <h3 class="checklist-group-title">🎒 Logistique</h3>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Tenue soignée préparée la veille</span>
+            </label>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Itinéraire vérifié — <strong>11 bis rue Scribe, 75009 Paris</strong><br><small style="opacity:.6">M° Opéra (lignes 3, 7, 8) ou Havre-Caumartin</small></span>
+            </label>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Arrivée prévue <strong>10 minutes en avance</strong></span>
+            </label>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Portfolio accessible sur téléphone, tablette ou imprimé</span>
+            </label>
+          </div>
+
+          <div class="checklist-group">
+            <h3 class="checklist-group-title">🔁 Après l'entretien</h3>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Demander la suite du processus avant de partir</span>
+            </label>
+            <label class="checklist-item">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+              <span>Envoyer un <strong>mail de remerciement</strong> le soir même</span>
+            </label>
+          </div>
+
+          <div class="checklist-progress-wrap" id="progressWrap">
+            <div class="checklist-progress-bar" id="progressBar" style="width: 0%"></div>
+            <span class="checklist-progress-label" id="progressLabel">0 / 11 complété</span>
+          </div>
+        </div>
+
+        <!-- Tip posture -->
+        <div class="posture-grid">
+          <div class="posture-card">
+            <div class="posture-icon">👔</div>
+            <h4>Dress code</h4>
+            <p>Sobre et soigné — PME créative dans le secteur culturel. Professionnel mais pas strict.</p>
+          </div>
+          <div class="posture-card">
+            <div class="posture-icon">🗣️</div>
+            <h4>Langage</h4>
+            <p>Parle "communication", "visuel", "engagement", "audience" — évite le jargon purement tech.</p>
+          </div>
+          <div class="posture-card">
+            <div class="posture-icon">✨</div>
+            <h4>Énergie</h4>
+            <p>Montre ton enthousiasme pour le spectacle vivant — si tu aimes le théâtre, dis-le !</p>
+          </div>
+          <div class="posture-card">
+            <div class="posture-icon">🌐</div>
+            <h4>Site web</h4>
+            <a href="https://www.amg-fechoz.com" target="_blank" class="posture-link">amg-fechoz.com →</a>
+            <a href="https://www.edemh.com" target="_blank" class="posture-link">edemh.com →</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div>
+            <p class="footer-title">Edem Hamrouni</p>
+            <p class="footer-sub">Designer UX/UI & Développeur Front-End · BUT MMI</p>
+          </div>
+          <div class="footer-links">
+            <a href="https://www.edemh.com" target="_blank">Portfolio</a>
+            <a href="https://www.amg-fechoz.com" target="_blank">AMG-Féchoz</a>
+            <a href="https://www.linkedin.com/in/edem-hamrouni" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+        <p class="footer-note">Guide de préparation généré le 4 mars 2026 · Bonne chance ! 🎭</p>
+      </div>
+    </footer>
+
+  </div><!-- end main-wrapper -->
+
+  <script src="script.js"></script>
+</body>
+</html>
